@@ -15,3 +15,7 @@ steps to commit
 ### git add = <file_name>
 ### git commit = Message
 ### git push=<Branch_name>
+
+# Changing normal folder into git repository
+
+![image](https://github.com/user-attachments/assets/55be935c-a416-4907-8cf0-2fc7e9d2565d)
