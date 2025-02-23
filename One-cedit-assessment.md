@@ -28,5 +28,8 @@ steps to commit
 ![image](https://github.com/user-attachments/assets/25ce3955-9ad7-4758-aaed-623a69ddc7aa)
 # git commit 
 ![image](https://github.com/user-attachments/assets/5097c3da-c94c-4f56-8e10-4d805bafe6b0)
+# git log 
+![image](https://github.com/user-attachments/assets/ee0c16fb-db88-4098-b429-59d54cd14724)
+
 
 
