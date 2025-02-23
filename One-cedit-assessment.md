@@ -2,3 +2,16 @@
 `git --version`
 
 ![image](https://github.com/user-attachments/assets/d6795da9-ad18-4a50-978f-70b052bdc7d6)
+
+* Free and open source distributed version control system(DVCS),Because DVCS have two repository, local repository and remote repository 
+* Source code management tools
+
+### git has 3 stage
+* modify
+* staged
+* committed
+
+steps to commit 
+### git add = <file_name>
+### git commit = Message
+### git push=<Branch_name>
