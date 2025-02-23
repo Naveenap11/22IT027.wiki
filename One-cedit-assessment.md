@@ -30,6 +30,10 @@ steps to commit
 ![image](https://github.com/user-attachments/assets/5097c3da-c94c-4f56-8e10-4d805bafe6b0)
 # git log 
 ![image](https://github.com/user-attachments/assets/ee0c16fb-db88-4098-b429-59d54cd14724)
+# Git branch  
+![image](https://github.com/user-attachments/assets/87575a7f-9a00-436d-acc6-c737f566ace8)
+# git push 
+
 
 
 
