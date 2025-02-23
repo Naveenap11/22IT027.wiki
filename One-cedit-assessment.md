@@ -19,3 +19,5 @@ steps to commit
 # Changing normal folder into git repository
 
 ![image](https://github.com/user-attachments/assets/55be935c-a416-4907-8cf0-2fc7e9d2565d)
+
+![image](https://github.com/user-attachments/assets/04cb2a9b-27fa-4dc9-bfb2-19672de52efc)
