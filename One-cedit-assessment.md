@@ -6,6 +6,9 @@
 * Free and open source distributed version control system(DVCS),Because DVCS have two repository, local repository and remote repository 
 * Source code management tools
 
+* Centralized version control system (CVCS)----SVN ---it has only remote repository 
+* Distributed version control system(DVCS)---GIT-- it has local repository and remote repository 
+
 ### git has 3 stage
 * modify
 * staged
@@ -21,7 +24,7 @@ steps to commit
 ![image](https://github.com/user-attachments/assets/55be935c-a416-4907-8cf0-2fc7e9d2565d)
 # Git add
 ![image](https://github.com/user-attachments/assets/04cb2a9b-27fa-4dc9-bfb2-19672de52efc)
-# Git username and password 
+# Git username and Mail
 ![image](https://github.com/user-attachments/assets/25ce3955-9ad7-4758-aaed-623a69ddc7aa)
 # git commit 
 ![image](https://github.com/user-attachments/assets/5097c3da-c94c-4f56-8e10-4d805bafe6b0)
