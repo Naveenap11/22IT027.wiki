@@ -35,14 +35,39 @@ CLI--command line interface
 ![image](https://github.com/user-attachments/assets/c6d236c2-cd0c-423b-8b02-4cc17964f0c6)
 * a container will be created in the background when we run the `docker run hello-world`
 * for viewing the container we run the below 3 command 
-###  * `docker container ls`
+###  * `docker container ls`--list 
 ![image](https://github.com/user-attachments/assets/3c1ec9cb-dad3-4ee0-87a5-d52ad56a969c)
 ### * `docker ps`
 ![image](https://github.com/user-attachments/assets/64e7114e-0c0f-41fc-ac8d-19911c8f527a)
- ### *  `docker ps -a`
+ ### *  `docker ps -a` ps--process
  ![image](https://github.com/user-attachments/assets/e97d1a39-f1ed-4812-ab0c-dd43046c2400)
  ### deleting the container, `docker rm<cont_id>`
 ![image](https://github.com/user-attachments/assets/2e1099ac-a6ac-435f-8e43-69ca0c844a8a)
+
+### docker pull images
+![image](https://github.com/user-attachments/assets/0e367da1-13e0-4068-a28d-11228b6efd9f)
+### `docker image ls`
+![image](https://github.com/user-attachments/assets/653e9207-bdd2-41b8-a35d-27957fcaf10c)
+### docker run
+![image](https://github.com/user-attachments/assets/6d4afcfc-e8a9-4ff3-99f6-ea71a733e93f)
+
+
+![image](https://github.com/user-attachments/assets/c873494c-68e1-4731-937d-76d56701cfe8)
+![image](https://github.com/user-attachments/assets/5b1ced84-f052-4d3f-a612-298837f0674b)
+### open the browser page
+
+![image](https://github.com/user-attachments/assets/339e0e83-aac3-4211-9021-987cde05a435)
+
+### for changing the localhost port number
+### syntax---p host_port: container_port 
+### eg: 35:80
+### changed port number 
+* -p means port or publish 
+![image](https://github.com/user-attachments/assets/4fbed7bf-17d2-4884-bf8c-5d8d26aa3fc7)
+
+![image](https://github.com/user-attachments/assets/aa0ab58b-bcd8-4b96-b9b9-7b7863ef0cbf)
+
+
 
 
 
