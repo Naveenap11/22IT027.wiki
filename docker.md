@@ -23,7 +23,13 @@ CLI--command line interface
 ![image](https://github.com/user-attachments/assets/4c1dd90e-b0ce-41db-9f1e-2ce84e49070c)
 ### docker pull 
 ![image](https://github.com/user-attachments/assets/72eac7f0-018d-4429-8606-761b09604133)
-
+### docker images
 ![image](https://github.com/user-attachments/assets/b33aa387-8476-495f-8df4-7c483b50d21f)
+### `docker pull hello-world`
+![image](https://github.com/user-attachments/assets/a0ee12f3-921e-4f7a-99c0-910784b52f4c)
+### remove images
+* rmi---remove image 
+![image](https://github.com/user-attachments/assets/8a7440d6-377f-4987-b635-997433dcfe72)
+
 
 
