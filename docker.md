@@ -67,6 +67,17 @@ CLI--command line interface
 
 ![image](https://github.com/user-attachments/assets/aa0ab58b-bcd8-4b96-b9b9-7b7863ef0cbf)
 
+### docker login
+![image](https://github.com/user-attachments/assets/152ba8b1-0749-40c7-9af2-c50fcd16b2a7)
+### docker logout 
+![image](https://github.com/user-attachments/assets/e97d4b4a-138f-4113-864b-3b23bb8dab89)
+## flask is the web application framework 
+![image](https://github.com/user-attachments/assets/1c27a08e-a138-4075-a8b3-7daaee6f8c30)
+![image](https://github.com/user-attachments/assets/df228cdb-abc3-4615-bef8-bc54aea36298)
+
+
+
+
 
 
 
