@@ -21,3 +21,6 @@ CLI--command line interface
 ![image](https://github.com/user-attachments/assets/4bef009c-84c8-4cd1-8a87-1b6250b125ea)
 ### docker images
 ![image](https://github.com/user-attachments/assets/4c1dd90e-b0ce-41db-9f1e-2ce84e49070c)
+### docker pull 
+![image](https://github.com/user-attachments/assets/72eac7f0-018d-4429-8606-761b09604133)
+
