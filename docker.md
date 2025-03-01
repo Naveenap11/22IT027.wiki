@@ -24,3 +24,6 @@ CLI--command line interface
 ### docker pull 
 ![image](https://github.com/user-attachments/assets/72eac7f0-018d-4429-8606-761b09604133)
 
+![image](https://github.com/user-attachments/assets/b33aa387-8476-495f-8df4-7c483b50d21f)
+
+
