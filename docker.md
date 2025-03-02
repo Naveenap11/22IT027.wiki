@@ -85,12 +85,12 @@ CLI--command line interface
 ![image](https://github.com/user-attachments/assets/8512223a-21a6-4908-b4a6-93cbaa6f345e)
 ### docker push 
 ![image](https://github.com/user-attachments/assets/166e5ba1-7815-469c-bc74-aa2239500890)
+### `docker compose up `
+![image](https://github.com/user-attachments/assets/40cc6daa-53af-447c-8c5b-0ad24780d34b)
+### `docker compose up -d`
+![image](https://github.com/user-attachments/assets/3e756caa-c95d-4ec6-8f55-064504d1dd52)
 
-
-
-
-
-
+![image](https://github.com/user-attachments/assets/ff4d77c2-8b54-453a-ad4c-a2b78213ed1a)
 
 
 
