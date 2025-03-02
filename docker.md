@@ -74,6 +74,10 @@ CLI--command line interface
 ## flask is the web application framework 
 ![image](https://github.com/user-attachments/assets/1c27a08e-a138-4075-a8b3-7daaee6f8c30)
 ![image](https://github.com/user-attachments/assets/df228cdb-abc3-4615-bef8-bc54aea36298)
+ ### * FROM- create a new build stage from a base image 
+### * LABEL - add metadata to an image 
+Docker file 
+![image](https://github.com/user-attachments/assets/50b15141-7b72-4233-93be-35b3eec8362f)
 
 
 
